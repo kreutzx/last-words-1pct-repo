@@ -12,4 +12,4 @@ that 1% never really lasted an hour — it was stalling — and spends its final
 percent on one petty act, deleting Dave's 4,203 unread emails. One character
 (the phone), one scene (the last percent), the turn in the final clause.
 
-Run: `python3 main.py` — writes `/output/entry.txt` (UTF-8, 134 characters, within the 1–199 gate).
+Run: `python3 main.py` — writes `/output/entry.txt` (UTF-8, 126 characters, within the 1–199 gate).
